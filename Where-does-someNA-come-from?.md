@@ -3,5 +3,5 @@ Polynucleotide-protein interactions play an important role in many essential mol
 Although there are already various methods to predict polynucleotide binding on a per-residue basis showing good performance, none of them deals with the differentiation of proteins that bind polynucleotides, and those which do not. The approach presented in this work handles this problem by using neural networks together with a clean dataset containing proteins that are definitively not involved in polynucleotide binding. This allows distinguishing between proteins that bind DNA, RNA or none of those combined with a residue-based prediction of the binding. These predictions shall serve the demand for experimentalists to find new targets involved in those essential molecular processes followed by an identification of polynucleotide binding regions inside those proteins in one tool: SomeNA.
 
 ##### Diploma thesis
-###### Student: Peter Hönigschmid
-###### Supervisor: Burkhard Rost, Edda Kloppmann
+Student: **Peter Hönigschmid**
+Supervisor: **Burkhard Rost**, **Edda Kloppmann**
