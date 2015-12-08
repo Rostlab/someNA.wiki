@@ -7,3 +7,5 @@ Although there are already various methods to predict polynucleotide binding on 
 ##### Diploma thesis
 Student: [**Peter Hönigschmid**](http://frishman.wzw.tum.de/index.php?id=49)  
 Supervisor: [**Burkhard Rost**](http://www.professoren.tum.de/en/rost-burkhard/), [**Edda Kloppmann**](http://www.bisb.uni-bayreuth.de/People/eddak/)
+
+Get the [full text](https://github.com/Rostlab/someNA/blob/develop/documentation/Thesis.pdf)
