@@ -35,31 +35,47 @@ of `autoconf`.
 
    The simplest way to compile this package is:
 
-  1. `cd` to the directory containing the package's source code and type
-     `./configure` to configure the package for your system.
+The simplest way to compile this package is:
+
+  1. Install all the required packages. For Debian-based linux distributions, you can easily `apt-get` most of them.
+      For the AI::FANN package, you can `cpan AI::FANN` to download and install it.
+
+  2. `cd` to the directory containing the package's source code.
+  
+  3. Type `aclocal`, then `autoconf`, then `automake -a` and finally `automake` to generate the configuration files 
+      specific to your system.
+
+  4. You should now have a `configure` script in the root of the git directory.
+      Type `./configure` to configure the package for your system.
 
      Running `configure` might take a while.  While running, it prints
      some messages telling which features it is checking for.
 
-  2. Type `make` to compile the package.
+  5. Type `make` to compile the package.
 
-  3. Optionally, type `make check` to run any self-tests that come with
+  6. Optionally, type `make check` to run any self-tests that come with
      the package, generally using the just-built uninstalled binaries.
 
-  4. Type `make install` to install the programs and any data files and
+  7. Type `make dist`, to build the package for installation. This will create a .tar.gz file in the working directory.
+
+  8. Type `debuild --lintian-opts --pedantic ` to bundle the package in a .deb file created in the home of your user.
+
+  9. Type `make install` to install the programs and any data files and
      documentation.  When installing into a prefix owned by root, it is
      recommended that the package be configured and built as a regular
      user, and only the `make install` phase executed with root
-     privileges.
+     privileges, thus being `sudo make install`.
 
-  5. Optionally, type `make installcheck` to repeat any self-tests, but
+  10. Optionally, type `make installcheck` to repeat any self-tests, but
      this time using the binaries in their final installed location.
      This target does not install anything.  Running this target as a
      regular user, particularly if the prior `make install` required
      root privileges, verifies that the installation completed
      correctly.
 
-  6. You can remove the program binaries and object files from the
+To clean the created binaries or uninstall the tool:
+
+  1. You can remove the program binaries and object files from the
      source code directory by typing `make clean`.  To also remove the
      files that `configure` created (so you can compile the package for
      a different kind of computer), type `make distclean`.  There is
@@ -68,12 +84,12 @@ of `autoconf`.
      all sorts of other programs in order to regenerate files that came
      with the distribution.
 
-  7. Often, you can also type `make uninstall` to remove the installed
+  2. Often, you can also type `make uninstall` to remove the installed
      files again.  In practice, not all packages have tested that
      uninstallation works correctly, even though it is required by the
      GNU Coding Standards.
 
-  8. Some packages, particularly those that use Automake, provide `make
+  3. Some packages, particularly those that use Automake, provide `make
      distcheck`, which can by used by developers to test that all other
      targets like `make install` and `make uninstall` work correctly.
      This target is generally not run by end users.
